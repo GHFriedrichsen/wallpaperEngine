@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #1e1e1e;
+            color: #d4d4d4;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: var(--font-size);
+            line-height: 1.5;
+            transition: background 0.5s, color 0.5s;
+        }
+
+            @keyframes gradientShift {
+                0% {
+                    background-position: 0% 50%;
+                }
+
+                50% {
+                    background-position: 100% 50%;
+                }
+
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+
+        .animated-background-dark {
+            background: linear-gradient(45deg, #000000,#3d0039, #000000);
+            background-size: 200% 200%;
+            animation: gradientShift 5s ease infinite;
+        }
+
+        .animated-background-light {
+            background: linear-gradient(135deg, #f0f0f0, #d3d3d3, #ffffff);
+            background-size: 200% 200%;
+            animation: gradientShift 10s ease infinite;
+        }
+    </style>
+</head>
+
+<body class="animated-background-dark">
+    <h1>Hello word!!</h1>
+
+</body>
+
+</html>
